@@ -1,0 +1,43 @@
+:root {
+  /* Exercise 3: Defining a Brand Primary color */
+  --primary-color: #6200ee;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+/* Exercise 1: Button with specific styles */
+.btn {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* Base styles for Header and Footer (used in Exercise 3) */
+.header,
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+
+
+h2 {
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
