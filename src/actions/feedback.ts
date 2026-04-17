@@ -15,17 +15,17 @@ export interface FeedbackState {
 const defaultFeedbacks: Feedback[] = [
   {
     id: 'f1',
-    name: 'Emily Chen',
+    name: 'Santosh Kumar',
     rating: 5,
-    message: 'The new design language is absolutely gorgeous! Love the glassmorphism approach.',
-    createdAt: new Date(Date.now() - 10000000).toISOString()
+    message: 'The new design language is fine !',
+    createdAt: new Date('2025-04-15').toISOString()
   },
   {
     id: 'f2',
-    name: 'Marcus Johnson',
+    name: 'Rakesh Kumar',
     rating: 4,
-    message: 'Great functionality, would love to see more keyboard shortcuts though.',
-    createdAt: new Date(Date.now() - 50000000).toISOString()
+    message: 'Great work, would love to see more features though.',
+    createdAt: new Date('2025-04-10').toISOString()
   }
 ];
 
